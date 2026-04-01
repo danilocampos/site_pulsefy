@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseFy - Plataforma Completa de CRM, IA e Automação</title>
+  <meta name="description" content="PulseFy é a plataforma completa de CRM, Inteligência Artificial e automação 100% personalizada para empresas que querem escalar suas vendas e atendimento.">
+  <meta name="keywords" content="crm, inteligência artificial, automação, pulsefy, gohighlevel, whatsapp business, crm vendas, automação marketing">
+  <link rel="canonical" href="https://pulsefy.io/">
+  <meta property="og:title" content="PulseFy - Plataforma Completa de CRM, IA e Automação">
+  <meta property="og:description" content="PulseFy é a plataforma completa de CRM, Inteligência Artificial e automação 100% personalizada. Gerencie leads, vendas e atendimento em um só lugar.">
+  <meta property="og:url" content="https://pulsefy.io/">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Inter+Tight:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════ NAVBAR ══════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo">
+        <img src="assets/logo-pulsefy.svg" alt="PulseFy" class="navbar__logo-img" width="178" height="51" loading="eager" decoding="async">
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#integracoes">Integrações</a></li>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#ecossistema">Ecossistema</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#planos">Planos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="navbar__actions">
+        <a class="btn btn-outline btn-nav" href="#" data-modal="open">Contato</a>
+        <a class="btn btn-dark btn-nav" href="#planos">Começar Agora</a>
+      </div>
+      <button class="navbar__toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu__links">
+      <li><a href="#integracoes">Integrações</a></li>
+      <li><a href="#funcionalidades">Funcionalidades</a></li>
+      <li><a href="#recursos">Recursos</a></li>
+      <li><a href="#plataforma">Plataforma</a></li>
+      <li><a href="#ecossistema">Ecossistema</a></li>
+      <li><a href="#seguranca">Segurança</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#" data-modal="open">Contato</a></li>
+    </ul>
+    <a class="btn btn-dark btn-full" href="#planos">Começar Agora</a>
+  </div>
+
+  <!-- ══════ HERO ══════ -->
+  <section class="section-hero">
+    <div class="container">
+      <!-- Social proof pill -->
+      <div class="hero-proof" data-animate="fade-in">
+        <div class="hero-proof__avatars">
+          <div class="hero-proof__avatar" style="background:#E8192C"></div>
+          <div class="hero-proof__avatar" style="background:#E8192C"></div>
+          <div class="hero-proof__avatar" style="background:#332B27"></div>
+        </div>
+        <span class="hero-proof__text">+500 Empresas</span>
+        <span class="hero-proof__divider">|</span>
+        <span class="hero-proof__stars">5.0 ★★★★★</span>
+      </div>
+
+      <h1 class="hero__title" data-animate="fade-up">
+        Plataforma completa de<br>
+        <span class="hero__accent">CRM, IA e Automação</span>
+      </h1>
+
+      <p class="hero__body" data-animate="fade-up">
+        Desenvolvemos soluções 100% personalizadas para <strong>Marketing, Vendas e Atendimento</strong> baseadas em Inteligência Artificial.
+      </p>
+
+      <div class="hero__actions" data-animate="fade-up">
+        <a class="btn btn-dark btn-lg" href="#planos">
+          Conhecer Planos
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <p class="hero__micro" data-animate="fade-in">Agende uma Demonstração &bull; Setup Personalizado 🔒</p>
+
+      <!-- Dashboard Mockup -->
+      <div class="hero__dashboard" data-animate="fade-up">
+        <div class="dash">
+          <!-- Nav bar -->
+          <div class="dash__nav">
+            <div class="dash__nav-left">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+              <span>Dashboard</span>
+            </div>
+            <div class="dash__nav-right">
+              <div class="dash__nav-avatars">
+                <div class="dash__nav-av" style="background:#ddd"></div>
+                <div class="dash__nav-av" style="background:#c8c0bb"></div>
+                <div class="dash__nav-av" style="background:#b8afa9"></div>
+                <span class="dash__nav-more">+3</span>
+              </div>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+              <span class="dash__nav-add">Adicionar</span>
+            </div>
+          </div>
+
+          <!-- Top row: Chart + Gauge -->
+          <div class="dash__top">
+            <div class="dash__chart-card">
+              <div class="dash__chart-header">
+                <span>Desempenho de vendas</span>
+                <span class="dash__chart-period-btn">Mensal <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+              </div>
+              <div class="dash__chart-area">
+                <div class="dash__chart-yaxis">
+                  <span>80K</span><span>50K</span><span>40K</span><span>30K</span><span>20K</span><span>10K</span><span>0</span>
+                </div>
+                <div class="dash__chart-bars">
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="22"></div><div class="dash__bar dash__bar--mid" data-h="18"></div></div><span>Abr</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="30"></div><div class="dash__bar dash__bar--mid" data-h="25"></div></div><span>Mai</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="25"></div><div class="dash__bar dash__bar--mid" data-h="20"></div></div><span>Jun</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="42"></div><div class="dash__bar dash__bar--mid" data-h="35"></div></div><span>Jul</span></div>
+                  <div class="dash__bar-group dash__bar-group--active"><div class="dash__bar-pair"><div class="dash__bar dash__bar--accent" data-h="58"></div><div class="dash__bar dash__bar--accent-light" data-h="48"></div></div><div class="dash__bar-dot"></div><span>Ago</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="32"></div><div class="dash__bar dash__bar--mid" data-h="28"></div></div><span>Set</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="38"></div><div class="dash__bar dash__bar--mid" data-h="30"></div></div><span>Out</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="36"></div><div class="dash__bar dash__bar--mid" data-h="32"></div></div><span>Nov</span></div>
+                  <div class="dash__bar-group"><div class="dash__bar-pair"><div class="dash__bar dash__bar--light" data-h="45"></div><div class="dash__bar dash__bar--mid" data-h="38"></div></div><span>Dez</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash__overview">
+              <div class="dash__card-head"><span>Visão geral de vendas</span><button class="dash__dots">⋮</button></div>
+              <div class="dash__gauge">
+                <svg viewBox="0 0 120 70" class="dash__gauge-svg">
+                  <path d="M15,65 A45,45 0 0,1 105,65" fill="none" stroke="#f0ebe8" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M15,65 A45,45 0 0,1 105,65" fill="none" stroke="var(--color-brand-primary)" stroke-width="8" stroke-linecap="round" stroke-dasharray="141.37" stroke-dashoffset="56" class="dash__gauge-fill"/>
+                </svg>
+                <div class="dash__gauge-label"><span class="dash__gauge-pct">60,2%</span><span class="dash__gauge-txt">Crescimento de vendas</span></div>
+              </div>
+              <div class="dash__overview-stats">
+                <div class="dash__overview-stat">
+                  <span class="dash__overview-stat-label">Nº de vendas</span>
+                  <div class="dash__overview-stat-row"><span class="dash__overview-stat-val">2.460</span><span class="dash__stat-change up">↑ 4,5%</span></div>
+                </div>
+                <div class="dash__overview-stat">
+                  <span class="dash__overview-stat-label">Receita total</span>
+                  <div class="dash__overview-stat-row"><span class="dash__overview-stat-val">R$ 45,3k</span><span class="dash__stat-change up">↑ 4,5%</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom row -->
+          <div class="dash__bottom">
+            <div class="dash__customers">
+              <div class="dash__card-head"><span>Clientes</span><span class="dash__chart-period-btn">Dia <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+              <p class="dash__card-sub">40+ Clientes Hoje</p>
+              <div class="dash__customer-row"><div class="dash__customer-avatar" style="background:linear-gradient(135deg,#c8b8a8,#a89888)"></div><div><strong>Adrian Voss</strong><small>adrian.voss@mail.com</small></div></div>
+              <div class="dash__customer-row"><div class="dash__customer-avatar" style="background:linear-gradient(135deg,#8ba89a,#6b9080)"></div><div><strong>Kieran Holt</strong><small>kieran.holt@mail.com</small></div></div>
+              <div class="dash__customer-row"><div class="dash__customer-avatar" style="background:linear-gradient(135deg,#a8a0c8,#8880a8)"></div><div><strong>Malik Arden</strong><small>malik.arden@mail.com</small></div></div>
+              <div class="dash__customer-row dash__customer-row--faded"><div class="dash__customer-avatar" style="background:#ddd"></div><div><strong>Darius Flint</strong></div></div>
+            </div>
+
+            <div class="dash__transactions">
+              <div class="dash__card-head"><span>Transações</span><button class="dash__dots">⋮</button></div>
+              <div class="dash__tx-value">R$ 686.900</div>
+              <div class="dash__tx-chart">
+                <div class="dash__tx-yaxis"><span>80K</span><span>60K</span><span>40K</span><span>20K</span><span>0</span></div>
+                <svg class="dash__tx-svg" viewBox="0 0 200 80" preserveAspectRatio="none">
+                  <path class="dash__tx-line dash__tx-line--main" d="M0,60 C20,55 35,30 60,40 C85,50 100,25 130,35 C155,42 175,20 200,28" fill="none" stroke="var(--color-brand-primary)" stroke-width="2"/>
+                  <path class="dash__tx-line dash__tx-line--secondary" d="M0,65 C20,62 35,50 60,52 C85,55 100,42 130,48 C155,52 175,38 200,42" fill="none" stroke="var(--color-brand-primary)" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.35"/>
+                  <path class="dash__tx-line dash__tx-line--tertiary" d="M0,70 C20,68 35,58 60,62 C85,65 100,55 130,58 C155,60 175,50 200,54" fill="none" stroke="#c8c0bb" stroke-width="1" opacity="0.3"/>
+                </svg>
+                <div class="dash__tx-xaxis"><span>Sáb 12</span><span>Dom 16</span><span>Seg 26</span><span>Ter 29</span><span>Qua 30</span></div>
+              </div>
+            </div>
+
+            <div class="dash__location">
+              <div class="dash__card-head"><span>Local de vendas</span><button class="dash__dots">⋮</button></div>
+              <div class="dash__map">
+                <svg viewBox="0 0 1010 666" class="dash__map-svg">
+                  <g fill="#ede8e5" stroke="none">
+                    <!-- North America -->
+                    <path d="M48,135 L58,120 L72,110 L95,105 L120,90 L145,82 L160,78 L180,80 L200,72 L220,65 L240,60 L260,62 L275,58 L290,62 L295,72 L285,85 L270,95 L260,105 L245,108 L230,115 L220,128 L210,135 L195,140 L188,155 L180,170 L170,180 L162,195 L155,210 L145,225 L138,240 L148,248 L165,252 L178,258 L192,268 L205,275 L220,285 L210,290 L195,288 L180,282 L165,280 L148,275 L135,268 L120,262 L108,258 L95,255 L82,248 L72,240 L65,225 L58,210 L50,195 L45,180 L42,165 L45,150 Z"/>
+                    <!-- Greenland -->
+                    <path d="M310,45 L330,38 L355,35 L375,40 L388,50 L392,65 L385,80 L370,88 L352,92 L335,88 L320,78 L312,65 L308,55 Z"/>
+                    <!-- South America -->
+                    <path d="M210,340 L225,332 L240,328 L258,325 L275,330 L288,340 L298,355 L305,372 L308,390 L310,410 L308,430 L302,448 L295,465 L285,480 L275,495 L268,512 L260,528 L252,540 L245,555 L240,565 L235,558 L228,542 L222,525 L218,508 L215,490 L212,472 L210,455 L205,438 L200,420 L198,400 L200,380 L205,360 Z"/>
+                    <!-- Europe -->
+                    <path d="M450,80 L465,75 L480,72 L498,75 L512,82 L520,92 L525,105 L528,118 L525,132 L518,142 L508,148 L495,155 L480,158 L468,162 L455,158 L445,150 L438,140 L435,128 L432,115 L435,100 L442,88 Z"/>
+                    <!-- UK/Ireland -->
+                    <path d="M425,88 L432,82 L440,80 L445,85 L442,92 L435,96 L428,95 Z"/>
+                    <!-- Africa -->
+                    <path d="M455,185 L472,178 L490,175 L510,178 L528,185 L542,195 L552,210 L558,228 L562,248 L565,270 L562,292 L558,312 L552,332 L545,350 L535,365 L525,378 L512,390 L498,398 L485,402 L472,398 L460,390 L450,378 L442,362 L438,345 L435,325 L432,305 L430,285 L432,265 L435,245 L440,225 L445,208 L448,195 Z"/>
+                    <!-- Asia -->
+                    <path d="M545,68 L570,58 L598,52 L625,48 L655,45 L685,48 L712,55 L738,52 L762,48 L788,52 L810,58 L830,68 L845,80 L855,95 L862,112 L865,130 L862,148 L855,165 L845,180 L832,192 L818,200 L802,205 L785,210 L770,218 L755,225 L740,230 L722,228 L705,222 L688,215 L672,210 L655,205 L638,200 L622,195 L608,188 L595,178 L582,168 L572,155 L562,142 L555,128 L548,112 L542,95 L540,80 Z"/>
+                    <!-- India -->
+                    <path d="M665,220 L680,225 L692,235 L700,248 L705,265 L702,282 L695,298 L685,310 L672,318 L658,315 L648,305 L642,290 L640,275 L642,258 L648,242 L655,230 Z"/>
+                    <!-- Southeast Asia -->
+                    <path d="M752,235 L768,230 L782,235 L792,245 L798,258 L795,272 L788,282 L778,288 L765,285 L755,275 L748,262 L748,248 Z"/>
+                    <!-- Japan -->
+                    <path d="M855,108 L862,100 L872,95 L882,98 L888,108 L885,120 L878,128 L868,130 L860,125 L855,115 Z"/>
+                    <!-- Australia -->
+                    <path d="M780,385 L800,375 L822,370 L845,372 L868,378 L888,388 L902,402 L910,418 L912,438 L908,455 L898,470 L885,480 L868,485 L848,488 L828,485 L810,478 L795,468 L782,455 L775,440 L772,422 L775,405 L778,392 Z"/>
+                    <!-- New Zealand -->
+                    <path d="M928,475 L935,468 L942,465 L948,470 L948,480 L942,488 L935,490 L928,485 Z"/>
+                    <!-- Indonesia -->
+                    <path d="M755,330 L775,325 L798,328 L818,332 L835,338 L848,345 L842,352 L828,355 L810,352 L792,348 L775,342 L762,338 Z"/>
+                  </g>
+                  <!-- Pins: Brasil, EUA, Europa -->
+                  <circle cx="255" cy="375" r="8" fill="var(--color-brand-primary)" class="dash__map-pin"/>
+                  <circle cx="255" cy="375" r="16" fill="var(--color-brand-primary)" opacity="0.18" class="dash__map-ping"/>
+                  <circle cx="165" cy="175" r="8" fill="var(--color-brand-primary)" class="dash__map-pin"/>
+                  <circle cx="165" cy="175" r="16" fill="var(--color-brand-primary)" opacity="0.18" class="dash__map-ping"/>
+                  <circle cx="490" cy="115" r="8" fill="var(--color-brand-primary)" class="dash__map-pin"/>
+                  <circle cx="490" cy="115" r="16" fill="var(--color-brand-primary)" opacity="0.18" class="dash__map-ping"/>
+                </svg>
+              </div>
+              <div class="dash__map-legend">
+                <div class="dash__map-flag">🇧🇷 <span>Brasil (4,2k)</span></div>
+                <div class="dash__map-flag">🇵🇹 <span>Portugal (3,6k)</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ INTEGRATIONS MARQUEE ══════ -->
+  <section class="section-trusted" id="integracoes" data-animate="fade-in">
+    <div class="container">
+      <header class="trusted__head">
+        <span class="pill">INTEGRAÇÕES</span>
+        <h2>Integra com suas ferramentas favoritas</h2>
+        <p>Integramos nativamente com <strong>Google, Meta, WhatsApp e pagamentos</strong>, e conectamos milhares de outras ferramentas via <strong>Zapier, Make e Webhooks</strong>.</p>
+      </header>
+    </div>
+    <div class="trusted__band">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__item"><img src="assets/logos/google.svg" alt="Google" loading="lazy"><span>Google</span></div>
+        <div class="marquee__item"><img src="assets/logos/zapier.svg" alt="Zapier" loading="lazy"><span>Zapier</span></div>
+        <div class="marquee__item"><img src="assets/logos/whatsapp.svg" alt="WhatsApp" loading="lazy"><span>WhatsApp</span></div>
+        <div class="marquee__item"><img src="assets/logos/facebook.svg" alt="Facebook" loading="lazy"><span>Facebook</span></div>
+        <div class="marquee__item"><img src="assets/logos/stripe.svg" alt="Stripe" loading="lazy"><span>Stripe</span></div>
+        <div class="marquee__item"><img src="assets/logos/shopify.svg" alt="Shopify" loading="lazy"><span>Shopify</span></div>
+        <div class="marquee__item"><img src="assets/logos/tiktok.svg" alt="TikTok" loading="lazy"><span>TikTok</span></div>
+        <div class="marquee__item"><img src="assets/logos/quickbooks.svg" alt="QuickBooks" loading="lazy"><span>QuickBooks</span></div>
+        <div class="marquee__item"><img src="assets/logos/xero.svg" alt="Xero" loading="lazy"><span>Xero</span></div>
+        <div class="marquee__item"><img src="assets/logos/meta.svg" alt="Meta" loading="lazy"><span>Meta</span></div>
+        <div class="marquee__item"><img src="assets/logos/instagram.svg" alt="Instagram" loading="lazy"><span>Instagram</span></div>
+        <div class="marquee__item"><img src="assets/logos/hubspot.svg" alt="HubSpot" loading="lazy"><span>HubSpot</span></div>
+        <div class="marquee__item"><img src="assets/logos/slack.svg" alt="Slack" loading="lazy"><span>Slack</span></div>
+        <div class="marquee__item"><img src="assets/logos/make.svg" alt="Make" loading="lazy"><span>Make</span></div>
+        <div class="marquee__item"><img src="assets/logos/notion.svg" alt="Notion" loading="lazy"><span>Notion</span></div>
+        <div class="marquee__item"><img src="assets/logos/linkedin.svg" alt="LinkedIn" loading="lazy"><span>LinkedIn</span></div>
+        <div class="marquee__item"><img src="assets/logos/gmail.svg" alt="Gmail" loading="lazy"><span>Gmail</span></div>
+        <div class="marquee__item"><img src="assets/logos/calendly.svg" alt="Calendly" loading="lazy"><span>Calendly</span></div>
+        <!-- Duplicated for seamless loop -->
+        <div class="marquee__item"><img src="assets/logos/google.svg" alt="Google" loading="lazy"><span>Google</span></div>
+        <div class="marquee__item"><img src="assets/logos/zapier.svg" alt="Zapier" loading="lazy"><span>Zapier</span></div>
+        <div class="marquee__item"><img src="assets/logos/whatsapp.svg" alt="WhatsApp" loading="lazy"><span>WhatsApp</span></div>
+        <div class="marquee__item"><img src="assets/logos/facebook.svg" alt="Facebook" loading="lazy"><span>Facebook</span></div>
+        <div class="marquee__item"><img src="assets/logos/stripe.svg" alt="Stripe" loading="lazy"><span>Stripe</span></div>
+        <div class="marquee__item"><img src="assets/logos/shopify.svg" alt="Shopify" loading="lazy"><span>Shopify</span></div>
+        <div class="marquee__item"><img src="assets/logos/tiktok.svg" alt="TikTok" loading="lazy"><span>TikTok</span></div>
+        <div class="marquee__item"><img src="assets/logos/quickbooks.svg" alt="QuickBooks" loading="lazy"><span>QuickBooks</span></div>
+        <div class="marquee__item"><img src="assets/logos/xero.svg" alt="Xero" loading="lazy"><span>Xero</span></div>
+        <div class="marquee__item"><img src="assets/logos/meta.svg" alt="Meta" loading="lazy"><span>Meta</span></div>
+        <div class="marquee__item"><img src="assets/logos/instagram.svg" alt="Instagram" loading="lazy"><span>Instagram</span></div>
+        <div class="marquee__item"><img src="assets/logos/hubspot.svg" alt="HubSpot" loading="lazy"><span>HubSpot</span></div>
+        <div class="marquee__item"><img src="assets/logos/slack.svg" alt="Slack" loading="lazy"><span>Slack</span></div>
+        <div class="marquee__item"><img src="assets/logos/make.svg" alt="Make" loading="lazy"><span>Make</span></div>
+        <div class="marquee__item"><img src="assets/logos/notion.svg" alt="Notion" loading="lazy"><span>Notion</span></div>
+        <div class="marquee__item"><img src="assets/logos/linkedin.svg" alt="LinkedIn" loading="lazy"><span>LinkedIn</span></div>
+        <div class="marquee__item"><img src="assets/logos/gmail.svg" alt="Gmail" loading="lazy"><span>Gmail</span></div>
+        <div class="marquee__item"><img src="assets/logos/calendly.svg" alt="Calendly" loading="lazy"><span>Calendly</span></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ══════ FUNCIONALIDADES CAROUSEL ══════ -->
+  <section class="section-carousel" id="funcionalidades">
+    <div class="container">
+      <div class="carousel-header" data-animate="fade-up">
+        <div>
+          <span class="pill">FUNCIONALIDADES</span>
+          <h2>Tudo o que sua empresa precisa, mais rápido!</h2>
+          <p>A <strong>única plataforma</strong> que une CRM, Atendimento Omnichannel e Inteligência Artificial em um só lugar.</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" id="carouselPrev" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+          <button class="carousel-btn" id="carouselNext" aria-label="Próximo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="carousel-track-wrapper" data-animate="fade-up">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-card">
+            <div class="carousel-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8192C" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/><circle cx="12" cy="4" r="1.5" fill="#E8192C" stroke="none"/></svg></div>
+            <h3>Gestão de Oportunidades</h3>
+            <p>Gerencie leads com <strong>pipelines ilimitados</strong>. Organize contatos, emita faturas e assine contratos digitalmente.</p>
+          </div>
+          <div class="carousel-card">
+            <div class="carousel-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8192C" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg></div>
+            <h3>Contatos e Atendimento</h3>
+            <p>Hub Omnichannel para WhatsApp, Instagram, Messenger, e-mail, telefone e chat. Responda via <strong>App Mobile</strong>.</p>
+          </div>
+          <div class="carousel-card">
+            <div class="carousel-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8192C" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <h3>Captação de Leads</h3>
+            <p>Crie <strong>Sites, Landing Pages, Formulários e Funis</strong> de alta conversão. Automatize pixel de conversão.</p>
+          </div>
+          <div class="carousel-card">
+            <div class="carousel-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8192C" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <h3>Campanhas de Marketing</h3>
+            <p>Campanhas de <strong>e-mail automatizadas</strong>, SMS, chamadas automáticas e mensagens no WhatsApp.</p>
+          </div>
+          <div class="carousel-card">
+            <div class="carousel-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8192C" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <h3>Dashboards e Relatórios</h3>
+            <p>Dashboards <strong>personalizados</strong> com KPIs de vendas e marketing. Relatórios automáticos de desempenho.</p>
+          </div>
+          <div class="carousel-card">
+            <div class="carousel-card__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8192C" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Automação e Integrações</h3>
+            <p><strong>Fluxos automatizados</strong> com gatilhos inteligentes. Instagram, Facebook, WhatsApp e APIs externas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ FEATURES DARK ══════ -->
+  <section class="section-features-dark" id="recursos">
+    <div class="container">
+      <div class="section-header-dark" data-animate="fade-up">
+        <span class="pill pill--dark">RECURSOS</span>
+        <h2>Sua solução all-in-one</h2>
+        <p>Todas as ferramentas que você precisa em uma única plataforma com Inteligência Artificial.</p>
+      </div>
+
+      <!-- Lifecycle tabs -->
+      <div class="feat-tabs" data-animate="fade-up">
+        <button class="feat-tab active" data-feat="captar">Captar</button>
+        <button class="feat-tab" data-feat="nutrir">Nutrir</button>
+        <button class="feat-tab" data-feat="converter">Converter</button>
+        <button class="feat-tab" data-feat="escalar">Escalar</button>
+        <button class="feat-tab" data-feat="reativar">Reativar</button>
+      </div>
+
+      <!-- Captar -->
+      <div class="feat-panel active" id="feat-captar" data-animate="fade-up">
+        <div class="feat-panel__content">
+          <div class="feat-panel__title-row feat-panel__title-row--funnel">
+            <span class="feat-panel__funnel-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            </span>
+            <h3>Atraia mais leads qualificados</h3>
+          </div>
+          <p>Transforme visitantes em oportunidades reais com páginas, formulários e campanhas de alta conversão.</p>
+          <div class="feat-list-columns">
+            <ul class="feat-list feat-list--stack">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>CRM</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>IA de voz (Voice AI)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Formulários, pesquisas e quizzes</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Sites, funis e landing pages</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Funis de webinar</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Chat widget / IA de conversação</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Rastreamento de chamadas</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>SMS e DMs sociais (inbound)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Planejador social</li>
+            </ul>
+            <ul class="feat-list feat-list--stack">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>SMS por ligação perdida</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Scanner de cartão de visita com IA</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>QR Codes</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Ferramenta de prospecção</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Gerenciador de anúncios (Google, Meta, TikTok)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="feat-panel__visual feat-panel__visual--sms">
+          <div class="feat-sms-chat dc-chat-mock" id="featSmsChat" aria-hidden="true">
+            <div class="feat-sms-typing-wrap" data-sms-typing>
+              <span class="dc-chat-tag">IA</span>
+              <span class="feat-sms-typing" role="presentation"><span></span><span></span><span></span></span>
+            </div>
+            <div class="dc-chat-msg received" data-sms-msg><span class="dc-chat-tag">IA</span>Desculpe, perdemos sua ligação! Quer agendar um horário?</div>
+            <div class="dc-chat-msg sent" data-sms-msg>Sim, a terça às 14h está livre?</div>
+            <div class="dc-chat-msg received" data-sms-msg><span class="dc-chat-tag">IA</span>Sim! Você está confirmado para terça às 14h. Obrigado!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Nutrir -->
+      <div class="feat-panel" id="feat-nutrir">
+        <div class="feat-panel__content">
+          <div class="feat-panel__title-row feat-panel__title-row--chat">
+            <span class="feat-panel__chat-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <h3>Relacionamentos que convertem</h3>
+          </div>
+          <p>As ferramentas que você precisa para fazer follow-up, manter relevância e construir confiança.</p>
+          <div class="feat-list-columns">
+            <ul class="feat-list feat-list--stack">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>IA de conversação (Conversation AI)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Canal unificado (SMS, Messenger, Instagram DM, WhatsApp, Livechat)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Pipelines de vendas</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Workflows e automações</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Calendários e snippets de texto</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Lembretes de agendamento</li>
+            </ul>
+            <ul class="feat-list feat-list--stack">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Voicemail sem toque (ringless)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>App mobile (com mensagens de vídeo)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Ligações outbound automatizadas</li>
+            </ul>
+          </div>
+        </div>
+        <div class="feat-panel__visual feat-panel__visual--flow" id="featNutrirFlow" aria-hidden="true">
+            <div class="feat-flow">
+            <div class="feat-flow__steps">
+              <div class="feat-flow__card" data-flow-step>
+                <span class="feat-flow__ico feat-flow__ico--wa" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.883 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                <span class="feat-flow__label">Mensagem WhatsApp de boas-vindas</span>
+              </div>
+              <div class="feat-flow__join" aria-hidden="true"><span>+</span></div>
+              <div class="feat-flow__card" data-flow-step>
+                <span class="feat-flow__ico feat-flow__ico--wait" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </span>
+                <span class="feat-flow__label feat-flow__label--stack"><strong>Aguardar</strong><span class="feat-flow__sub">30 min</span></span>
+              </div>
+              <div class="feat-flow__join" aria-hidden="true"><span>+</span></div>
+              <div class="feat-flow__card" data-flow-step>
+                <span class="feat-flow__ico feat-flow__ico--mail" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <span class="feat-flow__label">Enviar e-mail de follow-up</span>
+              </div>
+              <div class="feat-flow__tail-row">
+              <div class="feat-flow__join feat-flow__join--tail" aria-hidden="true"><span>+</span></div>
+              <div class="feat-flow__chat" data-nutrir-msg>
+                <span class="feat-flow__chat-badge" aria-hidden="true">IA</span>
+                <div class="feat-flow__bubble">
+                  <p>Oi! Só queria confirmar se você viu nossa mensagem no WhatsApp. Quer que eu te encaixe na agenda esta semana?</p>
+                </div>
+              </div>
+              </div>
+            </div>
+            </div>
+        </div>
+      </div>
+
+      <!-- Converter -->
+      <div class="feat-panel" id="feat-converter">
+        <div class="feat-panel__content">
+          <h3>Feche negócios com menos atrito</h3>
+          <p>Remova barreiras e transforme conversas em clientes pagantes de forma automatizada.</p>
+          <ul class="feat-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Lead Scoring (pontuação de leads)</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Propostas e Orçamentos</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Faturas e Cobranças Integradas</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Contratos Digitais</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Calendários de Agendamento</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Pagamentos e Links de Cobrança</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Upsell e Downsell Automatizados</li>
+          </ul>
+        </div>
+        <div class="feat-panel__visual">
+          <div class="dc-invoice-mock">
+            <div class="dc-invoice-header"><span>Fatura #1042</span><span class="dc-invoice-status">Pago ✓</span></div>
+            <div class="dc-invoice-row"><span>Setup VIP + IA</span><span>R$ 2.500</span></div>
+            <div class="dc-invoice-row"><span>Consultoria Extra</span><span>R$ 800</span></div>
+            <div class="dc-invoice-total"><span>Total</span><span>R$ 3.300</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Escalar -->
+      <div class="feat-panel" id="feat-escalar">
+        <div class="feat-panel__content">
+          <h3>Escale com IA e automação</h3>
+          <p>Dashboards, agentes de IA e automações que trabalham por você 24/7 enquanto sua equipe foca no estratégico.</p>
+          <ul class="feat-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Agentes de IA (GPT-4o, Claude)</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Voice AI (chamadas por IA)</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Dashboards e KPIs Personalizados</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Relatórios Automáticos de Desempenho</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Integrações via API, Webhooks, Zapier e Make</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Workflows Drag &amp; Drop Ilimitados</li>
+          </ul>
+        </div>
+        <div class="feat-panel__visual">
+          <div class="dbc-ai">
+            <div class="dbc-ai-bubble bot"><span class="dbc-ai-tag">IA</span>Agendei sua reunião para amanhã às 14h. Confirmação enviada!</div>
+            <div class="dbc-ai-bubble user">Perfeito, obrigado!</div>
+            <div class="dbc-ai-bubble bot"><span class="dbc-ai-tag">IA</span>Por nada! Estou aqui 24/7 para sua equipe.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reativar -->
+      <div class="feat-panel" id="feat-reativar">
+        <div class="feat-panel__content">
+          <h3>Reative sua base e gere vendas recorrentes</h3>
+          <p>Re-engaje leads antigos e clientes inativos com mensagens automatizadas e campanhas inteligentes.</p>
+          <ul class="feat-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Campanhas Broadcast (E-mail, SMS, WhatsApp, Messenger)</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Listas Inteligentes e Segmentação</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Campanhas Automáticas de Aniversário</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Templates de Reativação de Base</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Content AI (geração de conteúdo)</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Newsletter e Automação de E-mail</li>
+          </ul>
+        </div>
+        <div class="feat-panel__visual">
+          <div class="dc-email">
+            <div class="dc-email-lines"><div></div><div></div><div></div></div>
+            <div class="dc-email-send">DISPARAR CAMPANHA</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════ PLATFORM SHOWCASE — DESEJO: visualização do produto ══════ -->
+  <section class="section-platform" id="plataforma">
+    <div class="container">
+      <div class="platform-layout" data-animate="fade-up">
+        <div class="platform-text">
+          <span class="pill pill--brand">⚡ Potencialize com IA</span>
+          <h2>O sistema operacional <br>do seu negócio</h2>
+          <p>Todas as ferramentas para captar, nutrir e converter leads em vendas, avaliações e clientes recorrentes.</p>
+          <div class="platform-stats">
+            <div class="platform-stat"><span class="platform-stat__val">7M+</span><span class="platform-stat__label">Chamadas de IA</span></div>
+            <div class="platform-stat"><span class="platform-stat__val">7.3B+</span><span class="platform-stat__label">Leads Gerados</span></div>
+            <div class="platform-stat"><span class="platform-stat__val">179M+</span><span class="platform-stat__label">Agendamentos</span></div>
+          </div>
+          <a class="btn btn-brand" href="#" data-modal="open">Começar Agora <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="platform-mockup">
+          <img src="assets/platform-screenshot.png" alt="PulseFy — Gestão de Reputação, Avaliações e IA" class="platform-img" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ ICON GRID — DESEJO: abrangência ══════ -->
+  <section class="section-icon-grid" id="ecossistema">
+    <div class="container">
+      <div class="section-header-dark" data-animate="fade-up">
+        <h2>Tudo em um só lugar</h2>
+        <p>O ecossistema PulseFy substitui dezenas de ferramentas caras para focar naquilo que mais importa: o seu negócio.</p>
+      </div>
+      <div class="icon-grid" data-animate="fade-up">
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <span>CRM</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span>Marketing</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span>Integrações</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <span>Automação</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          <span>Pipelines</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+          <span>Contratos</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Agendamento</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="16" cy="8" r="1.5" fill="currentColor" stroke="none"/><path d="M2 15l5-5 3 3 4-4 8 8v1a5 5 0 01-5 5H7a5 5 0 01-5-5z"/></svg>
+          <span>Mídias Sociais</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6l3-3"/><path d="M12 2v6l-3-3"/><rect x="3" y="10" width="18" height="11" rx="2"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+          <span>Pagamentos</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          <span>Analytics</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+          <span>Sites e Funis</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+          <span>Bancos de Form</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>Inteligência Artificial</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span>Segurança SOC2</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="12" y2="17"/></svg>
+          <span>Faturas</span>
+        </div>
+        <div class="icon-grid__item">
+          <svg class="icon-grid__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          <span>E-mails</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ HOW IT WORKS (Steps) — DESEJO: confiança ══════ -->
+  <section class="section-steps" id="seguranca">
+    <div class="container">
+      <div class="step-panel" data-animate="fade-up">
+        <div class="step-panel__text">
+          <span class="pill">SEGURANÇA</span>
+          <h2>Infraestrutura de Nível Corporativo</h2>
+          <p>A PulseFy é uma plataforma completa de CRM e automação 100% personalizada para o mercado brasileiro e suporte nacional, construída sobre a tecnologia líder da GoHighLevel — infraestrutura enterprise hospedada em nuvens seguras (Google Cloud e AWS), com uptime 99,9%+, criptografia avançada e certificações globais (SOC 2 Type II, GDPR e EU Data Privacy Framework).</p>
+          <p>Isso significa: estabilidade mundial, conformidade legal garantida, segurança de dados em repouso (AES-256) e em trânsito (TLS 1.3), backups diários, e o melhor — suporte local em português da nossa equipe, cuidando de implementação, customizações e otimização contínua do seu negócio.</p>
+          <a class="btn btn-dark" href="#" data-modal="open">Agendar Demonstração <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        <div class="step-panel__visual">
+          <div class="security-panel">
+            <div class="security-grid">
+              <div class="security-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-success)" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>SOC 2 Type II</span></div>
+              <div class="security-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-success)" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>GDPR</span></div>
+              <div class="security-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-success)" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg><span>AES-256 + TLS 1.3</span></div>
+              <div class="security-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-success)" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>99.9% Uptime</span></div>
+            </div>
+            <div class="security-panel__infra">
+              <span class="security-panel__label">Infraestrutura &amp; ecossistema</span>
+              <div class="security-partners-strip">
+                <img src="assets/logos-parceiros-infra.png" alt="Google Cloud, Amazon Web Services, Meta Business Partner e HighLevel" width="684" height="46" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ PRICING ══════ -->
+  <section class="section-pricing" id="planos">
+    <div class="container">
+      <div class="section-header-dark" data-animate="fade-up">
+        <span class="pill pill--dark">PLANOS</span>
+        <h2>Seu negócio em um novo patamar</h2>
+        <p>Nossos planos e serviços de Setup para escalar suas operações.</p>
+      </div>
+
+      <div class="pricing-grid pricing-grid--plans" data-animate="fade-up">
+        <div class="pricing-col pricing-col--subscribe">
+          <span class="pricing-col__eyebrow">Plano</span>
+          <div class="pricing-card-wrap pricing-card-wrap--subscribe">
+            <div class="pricing-card pricing-card--subscribe">
+              <div class="pricing-card__header">
+                <span class="pricing-card__badge">Mensalidade recorrente</span>
+                <h3>Plano CRM Completo</h3>
+              </div>
+              <div class="pricing-license-bundle">
+                <div class="pricing-license-row" aria-live="polite">
+                  <div class="pricing-total-strip pricing-total-strip--inline">
+                    <span class="pricing-total-strip__label">Licença mensal</span>
+                    <p class="pricing-total-strip__value">
+                      <span class="pricing-total-strip__currency">R$</span>
+                      <span class="pricing-total-strip__amount" id="pricingSubscriptionTotal">700</span>
+                      <span class="pricing-total-strip__period">/mês</span>
+                    </p>
+                  </div>
+                  <p class="pricing-license-breakdown" id="pricingLicenseBreakdown"><span id="pricingUsersDisplay">2</span> × R$&nbsp;350 <span class="pricing-license-breakdown__muted">/usuário</span></p>
+                  <div class="pricing-users-control pricing-users-control--inline">
+                    <label class="pricing-users-label pricing-users-label--sr" for="pricingUsersRange">Usuários na licença</label>
+                    <div class="pricing-users-stepper">
+                      <button type="button" class="pricing-users-btn" id="pricingUsersDec" aria-label="Diminuir usuários">−</button>
+                      <input type="range" class="pricing-users-range" id="pricingUsersRange" min="2" max="30" value="2" step="1" data-price-per-user="350" aria-valuemin="2" aria-valuemax="30" aria-valuenow="2" aria-describedby="pricingUsersHint">
+                      <button type="button" class="pricing-users-btn" id="pricingUsersInc" aria-label="Aumentar usuários">+</button>
+                    </div>
+                  </div>
+                </div>
+                <p class="pricing-users-hint" id="pricingUsersHint">Inclui acesso à plataforma para todos os usuários listados.</p>
+              </div>
+              <div class="pricing-card__divider"></div>
+              <p class="pricing-card__includes">Recursos incluídos</p>
+              <ul class="pricing-card__features">
+                <li>Licença mensal por usuário (veja o total acima)</li>
+                <li>Facebook Messenger e Instagram Direct</li>
+                <li>Automações e CRM completo</li>
+                <li>Planejador Social</li>
+                <li>E-mail Marketing*</li>
+                <li>WhatsApp API*</li>
+                <li>Telefonia VOIP*</li>
+                <li>Conversation AI*</li>
+              </ul>
+              <p class="pricing-card__note">*Custo variável por consumo (WhatsApp, IA, e-mail, SMS).</p>
+              <a class="btn btn-outline btn-full" href="#" data-modal="open">Falar com Consultor</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-col">
+          <span class="pricing-col__eyebrow">Implantação</span>
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <span class="pricing-card__badge">Pagamento único</span>
+              <h3>Implantação Básica</h3>
+              <p>Para clientes que ainda não possuem o serviço de gestão de CRM incluído em seu contrato.</p>
+            </div>
+            <div class="pricing-card__price"><span class="pricing-card__currency">R$</span><span class="pricing-card__amount">1.500</span><span class="pricing-card__period">/único</span></div>
+            <div class="pricing-card__divider"></div>
+            <p class="pricing-card__includes">Recursos incluídos</p>
+            <ul class="pricing-card__features">
+              <li>1 Régua de Automação</li>
+              <li>3 Templates de E-mail</li>
+              <li>Pipelines</li>
+              <li>Regras de Acesso</li>
+              <li>Integrações com LP</li>
+              <li>Integração Instagram</li>
+              <li>Ativação de WhatsApp</li>
+              <li>Integração de Anúncios</li>
+              <li>Treinamento</li>
+            </ul>
+            <a class="btn btn-outline btn-full" href="#" data-modal="open">Agendar Setup</a>
+          </div>
+        </div>
+
+        <div class="pricing-col">
+          <span class="pricing-col__eyebrow">Implantação + IA</span>
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <span class="pricing-card__badge">Pagamento único</span>
+              <h3>Implantação CRM + IA</h3>
+              <p>Para clientes que ainda não possuem o serviço de gestão de CRM incluído em seu contrato.</p>
+            </div>
+            <div class="pricing-card__price"><span class="pricing-card__currency">R$</span><span class="pricing-card__amount">2.500</span><span class="pricing-card__period">/único</span></div>
+            <div class="pricing-card__divider"></div>
+            <p class="pricing-card__includes">Recursos incluídos</p>
+            <ul class="pricing-card__features">
+              <li>1 Régua de Automação</li>
+              <li>3 Templates de E-mail</li>
+              <li>Pipelines</li>
+              <li>Regras de Acesso</li>
+              <li>Integrações com LP</li>
+              <li>Integração Instagram</li>
+              <li>Ativação de WhatsApp</li>
+              <li>Integração de Anúncios</li>
+              <li>Treinamento</li>
+              <li>Agente de IA</li>
+            </ul>
+            <a class="btn btn-dark btn-full" href="#" data-modal="open">Escolher CRM + IA</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="pricing-footnote" data-animate="fade-in">Consumo variável (WhatsApp, IA, Email, SMS) cobrado à parte. Custo pode variar conforme cotação do dólar.</p>
+    </div>
+  </section>
+
+  <!-- ══════ FAQ (padrão Framer FAQs — stack + accordions) ══════ -->
+  <section class="section-faq" id="faq">
+    <div class="container">
+      <div class="faq-framer" data-animate="fade-up">
+        <div class="faq-framer__intro">
+          <span class="pill">FAQ</span>
+          <h2 class="faq-framer__title">Dúvidas frequentes</h2>
+        </div>
+        <div class="faq-framer__panel" role="region" aria-label="Perguntas frequentes">
+          <div class="faq-framer__list">
+            <div class="faq-item faq-item--framer open">
+              <button type="button" class="faq-item__q" aria-expanded="true" aria-controls="faq-a-1" id="faq-q-1">
+                <span class="faq-item__q-text">A PulseFy integra com outras ferramentas?</span>
+                <span class="faq-item__icon" aria-hidden="true"><span class="faq-item__icon-bar"></span><span class="faq-item__icon-bar"></span></span>
+              </button>
+              <div class="faq-item__a" id="faq-a-1" role="region" aria-labelledby="faq-q-1" aria-hidden="false">
+                <div class="faq-item__a-inner"><p>Sim. Integramos nativamente com Google Agenda, Gmail, Drive, ClickUp, Notion, Meta Ads, TikTok Ads, LinkedIn Ads, QuickBooks, Xero, Stripe, PagSeguro e milhares de outras ferramentas via Zapier, Make (Integromat) e Webhooks.</p></div>
+              </div>
+            </div>
+            <div class="faq-item faq-item--framer">
+              <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+                <span class="faq-item__q-text">A PulseFy é apenas um CRM clássico?</span>
+                <span class="faq-item__icon" aria-hidden="true"><span class="faq-item__icon-bar"></span><span class="faq-item__icon-bar"></span></span>
+              </button>
+              <div class="faq-item__a" id="faq-a-2" role="region" aria-labelledby="faq-q-2" aria-hidden="true">
+                <div class="faq-item__a-inner"><p>Não. Somos uma plataforma All-in-One. Além de CRM completo, fornecemos disparo de SMS/WhatsApp, construtor de sites e funis, planejador social, e-mail marketing, painel de afiliados e Inteligência Artificial nativa com agentes autônomos.</p></div>
+              </div>
+            </div>
+            <div class="faq-item faq-item--framer">
+              <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+                <span class="faq-item__q-text">Como funciona a integração com WhatsApp e Telefonia?</span>
+                <span class="faq-item__icon" aria-hidden="true"><span class="faq-item__icon-bar"></span><span class="faq-item__icon-bar"></span></span>
+              </button>
+              <div class="faq-item__a" id="faq-a-3" role="region" aria-labelledby="faq-q-3" aria-hidden="true">
+                <div class="faq-item__a-inner"><p>Através da nossa infraestrutura (como BR Cel), oferecemos números fixos, variáveis, 0800 e móveis em mais de 1.200 cidades para que seu cliente seja atendido profissionalmente dentro da mesma plataforma.</p></div>
+              </div>
+            </div>
+            <div class="faq-item faq-item--framer">
+              <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+                <span class="faq-item__q-text">Meus dados corporativos estão seguros?</span>
+                <span class="faq-item__icon" aria-hidden="true"><span class="faq-item__icon-bar"></span><span class="faq-item__icon-bar"></span></span>
+              </button>
+              <div class="faq-item__a" id="faq-a-4" role="region" aria-labelledby="faq-q-4" aria-hidden="true">
+                <div class="faq-item__a-inner"><p>Sim. Infraestrutura Cloud distribuída entre Google Cloud e AWS, com conformidade SOC 2 Type II, GDPR, criptografia AES-256, TLS 1.3, backups diários e uptime 99,9%.</p></div>
+              </div>
+            </div>
+            <div class="faq-item faq-item--framer">
+              <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-a-5" id="faq-q-5">
+                <span class="faq-item__q-text">A PulseFy ajuda com a implementação (setup)?</span>
+                <span class="faq-item__icon" aria-hidden="true"><span class="faq-item__icon-bar"></span><span class="faq-item__icon-bar"></span></span>
+              </button>
+              <div class="faq-item__a" id="faq-a-5" role="region" aria-labelledby="faq-q-5" aria-hidden="true">
+                <div class="faq-item__a-inner"><p>Sim. Oferecemos Setup Básico ou VIP + IA para migrar sua operação, configurar pipelines, automações e agentes de IA, além de treinar o seu time.</p></div>
+              </div>
+            </div>
+            <div class="faq-item faq-item--framer">
+              <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-a-6" id="faq-q-6">
+                <span class="faq-item__q-text">Quais modelos de IA posso usar?</span>
+                <span class="faq-item__icon" aria-hidden="true"><span class="faq-item__icon-bar"></span><span class="faq-item__icon-bar"></span></span>
+              </button>
+              <div class="faq-item__a" id="faq-a-6" role="region" aria-labelledby="faq-q-6" aria-hidden="true">
+                <div class="faq-item__a-inner"><p>Suportamos múltiplos modelos via OpenRouter, incluindo GPT-4o, Claude e outros. Treine agentes com material da sua empresa e defina fluxos autônomos de atendimento e agendamento.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ CTA BANNER ══════ -->
+  <section class="section-cta-banner">
+    <div class="container">
+      <div class="cta-banner" data-animate="fade-up">
+        <h2>Comece hoje mesmo!</h2>
+        <p>Junte-se a centenas de empresas que já escalam vendas e atendimento com IA.</p>
+        <a class="btn btn-primary btn-lg" href="#" data-modal="open">Agendar Demonstração <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ FOOTER (Dark) ══════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <img src="assets/logo-pulsefy-footer.svg" alt="PulseFy" class="footer__logo-img" width="178" height="51" loading="lazy" decoding="async">
+          </a>
+          <p>Plataforma completa de CRM, IA e Automação para empresas que querem escalar vendas e atendimento.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <a href="#funcionalidades">Funcionalidades</a>
+          <a href="#planos">Planos</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer__col">
+          <h4>Empresa</h4>
+          <a href="#" data-modal="open">Contato</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <a href="mailto:danilo@pulsefy.io">danilo@pulsefy.io</a>
+          <a href="tel:+5534998105536">+55 (34) 9 9810-5536</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 PulseFy — Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════ MODAL ══════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal__close" id="modalClose" aria-label="Fechar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+      <h3>Agende uma Demonstração</h3>
+      <p class="modal__sub">Descubra como a PulseFy pode ajudar sua empresa a crescer.</p>
+      <form class="modal__form" id="contactForm">
+        <div class="form-group"><label for="name">Nome Completo</label><input type="text" id="name" placeholder="Seu nome" required></div>
+        <div class="form-group"><label for="email">E-mail Profissional</label><input type="email" id="email" placeholder="nome@empresa.com" required></div>
+        <div class="form-group"><label for="phone">Telefone / WhatsApp</label><div class="form-phone"><select id="countryCode"><option value="+55">🇧🇷 +55</option><option value="+1">🇺🇸 +1</option><option value="+351">🇵🇹 +351</option></select><input type="tel" id="phone" placeholder="(00) 00000-0000" required></div></div>
+        <div class="form-group"><label for="company">Empresa</label><input type="text" id="company" placeholder="Nome da sua empresa"></div>
+        <div class="form-group"><label for="notes">Observações</label><textarea id="notes" placeholder="Informações adicionais..." rows="3"></textarea></div>
+        <button type="submit" class="btn btn-primary btn-full">Solicitar Contato</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
